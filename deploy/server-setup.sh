@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Run ON the EC2 server (Ubuntu) as the ubuntu user:
+#   curl -fsSL https://raw.githubusercontent.com/productlal10/TMH-WEBSITE/main/deploy/server-setup.sh | bash
+# Installs nginx, clones/pulls the repo, serves it, and (once DNS points here) adds HTTPS.
+# Re-run any time to deploy the latest commit.
+set -euo pipefail
+REPO=https://github.com/productlal10/TMH-WEBSITE.git
+DOMAIN=themanufacturinghouse.com
+SRC=/opt/tmh-website
+
+sudo apt-get update -y
+sudo apt-get install -y nginx git rsync dnsutils certbot python3-certbot-nginx
+
+if [ -d "$SRC/.git" ]; then sudo git -C "$SRC" pull --ff-only; else sudo git clone "$REPO" "$SRC"; fi
+
+sudo mkdir -p /var/www/tmh
+sudo rsync -a --delete --exclude .git --exclude deploy "$SRC"/ /var/www/tmh/
+sudo chown -R www-data:www-data /var/www/tmh
+
+sudo cp "$SRC/deploy/nginx-tmh.conf" /etc/nginx/sites-available/tmh
+sudo ln -sf /etc/nginx/sites-available/tmh /etc/nginx/sites-enabled/tmh
+sudo rm -f /etc/nginx/sites-enabled/default
+sudo nginx -t && sudo systemctl enable --now nginx && sudo systemctl reload nginx
+echo "Site is live over HTTP on this server."
+
+# HTTPS only works once the Route 53 A records point at this server.
+if [ "$(dig +short $DOMAIN | tail -1)" = "$(curl -s https://checkip.amazonaws.com)" ]; then
+  if [ ! -d /etc/letsencrypt/live/$DOMAIN ]; then
+    sudo certbot --nginx -d $DOMAIN -d www.$DOMAIN --non-interactive --agree-tos --register-unsafely-without-email --redirect
+  fi
+  echo "HTTPS enabled."
+else
+  echo "DNS does not point here yet; rerun this script after it does to enable HTTPS."
+fi

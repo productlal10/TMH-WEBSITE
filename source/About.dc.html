@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About us — The Manufacturing House</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F3EF;color:#15161A;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:#15161A}a:hover{color:#B3261E}
+img,video{display:block}
+.disp{font-family:'Archivo',sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-0.025em;line-height:0.94;margin:0}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:500}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;margin:0}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.lede{margin:0;font-size:18px;line-height:1.65}
+.navlink{text-decoration:none;color:inherit;font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:12px 2px;border-bottom:1.5px solid transparent;transition:border-color .25s ease,opacity .25s ease;opacity:.86}
+.navlink:hover{opacity:1;border-bottom-color:currentColor;color:inherit}
+.navlink.on{opacity:1;border-bottom-color:#FF6B52}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:0 26px;text-decoration:none;font-weight:600;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;border-radius:2px;transition:background .3s ease,color .3s ease,transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s ease;cursor:pointer;border:1px solid transparent;box-sizing:border-box}
+.btn svg{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-red{background:#B3261E;color:#fff}.btn-red:hover{background:#8F1D16;color:#fff}
+.btn-ink{background:#15161A;color:#fff}.btn-ink:hover{background:#000;color:#fff}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}.btn-ghost:hover{color:inherit;background:rgba(127,127,127,.12)}
+.ph{position:relative;overflow:hidden;background:#1d1f24}
+.ph > img,.ph > video{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.ph:hover > img{transform:scale(1.045)}
+.shade{position:absolute;inset:0;pointer-events:none}
+.chip{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:0 16px;border:1px solid currentColor;font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;box-sizing:border-box}
+.dot{width:7px;height:7px;border-radius:50%;background:currentColor;display:inline-block}
+.live{width:8px;height:8px;border-radius:50%;background:#FF6B52;display:inline-block;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+.marquee{overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:inline-flex;align-items:center;gap:64px;padding-right:64px;animation:mq 46s linear infinite}
+.mq-track:hover{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.wm{font-family:'Archivo',sans-serif;font-weight:800;font-size:44px;letter-spacing:-0.02em;font-stretch:108%}
+.wm.o{color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.55)}
+.card-glass{background:rgba(245,243,239,.08);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hair{border:0;border-top:1px solid rgba(21,22,26,.14);margin:0}
+.hair-d{border:0;border-top:1px solid rgba(255,255,255,.14);margin:0}
+.fact{display:grid;grid-template-columns:52px 1fr;gap:20px;padding:26px 0;border-top:1px solid rgba(21,22,26,.14)}
+.ico{width:46px;height:46px;border-radius:50%;border:1px solid rgba(21,22,26,.3);display:grid;place-items:center;color:#B3261E}
+/* steps accordion */
+.steps{display:flex;gap:6px;height:620px}
+.step{position:relative;flex:1 1 0;min-width:0;overflow:hidden;cursor:pointer;border:0;padding:0;margin:0;background:#111;color:#fff;text-align:left;font:inherit;transition:flex-grow .7s cubic-bezier(.2,.7,.2,1)}
+.step.on{flex-grow:5.2}
+.step > img,.step > video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .7s ease;filter:saturate(.7) brightness(.62)}
+.step.on > img,.step.on > video{filter:none;transform:scale(1.03)}
+.step .scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,9,11,.92) 0%,rgba(8,9,11,.35) 45%,rgba(8,9,11,.15) 100%)}
+.step .num{position:absolute;top:22px;left:22px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:rgba(255,255,255,.8)}
+.step .vlabel{position:absolute;left:50%;bottom:34px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:'Archivo',sans-serif;font-weight:700;font-size:24px;letter-spacing:-0.01em;white-space:nowrap;transition:opacity .4s ease}
+.step.on .vlabel{opacity:0}
+.step .body{position:absolute;left:36px;right:36px;bottom:36px;display:flex;flex-direction:column;gap:14px;opacity:0;transform:translateY(16px);transition:opacity .5s ease .15s,transform .6s cubic-bezier(.2,.7,.2,1) .15s;max-width:560px}
+.step.on .body{opacity:1;transform:none}
+.step:focus-visible{outline:2px solid #FF6B52;outline-offset:2px}
+/* brand explorer */
+.btab{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;width:100%;min-height:76px;padding:0 4px;background:transparent;border:0;border-top:1px solid rgba(21,22,26,.14);cursor:pointer;text-align:left;font:inherit;color:#57534B;transition:color .3s ease,padding .4s cubic-bezier(.2,.7,.2,1)}
+.btab .bn{font-family:'Archivo',sans-serif;font-weight:800;font-size:30px;letter-spacing:-0.02em;font-stretch:108%}
+.btab:hover{color:#15161A}
+.btab.on{color:#15161A;padding-left:14px}
+.btab.on .bi{color:#B3261E}
+.btab:focus-visible{outline:2px solid #B3261E;outline-offset:-2px}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;height:640px}
+.mosaic .ph:first-child{grid-column:span 2;grid-row:span 2}
+.fadein{animation:fadein .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* tunnel */
+.tunnel{position:relative;height:940px;overflow:hidden;background:#08090B;color:#fff;perspective:1200px;transform-style:preserve-3d}
+.tgrid{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 55%,transparent 100%);opacity:.55}
+.tglow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 52%,rgba(179,38,30,.34) 0%,rgba(179,38,30,.08) 38%,transparent 70%)}
+.tring{position:absolute;left:50%;top:50%;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%)}
+.tspace{position:absolute;inset:0;pointer-events:none;transform-style:preserve-3d}
+.tcard{position:absolute;left:50%;top:50%;width:220px;aspect-ratio:4/5;margin:0;will-change:transform,opacity;opacity:0;transform:translate3d(-50%,-50%,-1700px)}
+.tcard .in{position:relative;width:100%;height:100%;overflow:hidden;border-radius:14px;background:#1a1b1f;box-shadow:0 30px 60px -20px rgba(0,0,0,.9);outline:1px solid rgba(255,255,255,.14);outline-offset:-1px}
+.tcard img{width:100%;height:100%;object-fit:cover}
+.tcard figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(0deg,rgba(0,0,0,.82),rgba(0,0,0,0));font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;line-height:1.45;color:rgba(255,255,255,.95)}
+.tcard figcaption b{display:block;color:#F4D03F;font-weight:500}
+.tline{width:1px;height:28px;background:linear-gradient(180deg,#FF6B52,transparent);animation:drip 1.8s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* reels */
+.reel{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:4px;background:#111}
+.reel video{width:100%;height:100%;object-fit:cover}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:300px;gap:10px}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 22px;background:linear-gradient(0deg,rgba(8,9,11,.85),rgba(8,9,11,0));color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.lane{display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:center;padding:22px 0;border-top:1px solid rgba(21,22,26,.14)}
+.lane .bar{height:1px;background:linear-gradient(90deg,#B3261E,rgba(179,38,30,.15));position:relative}
+.lane .bar::after{content:"";position:absolute;right:0;top:-4px;width:9px;height:9px;border-radius:50%;background:#B3261E}
+@supports (animation-timeline: view()){
+ .rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 38%}
+ @keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion: reduce){.mq-track,.live,.tline{animation:none}.rv{animation:none}}
+@media (max-width:900px){.steps{flex-direction:column;height:auto}.step{flex:none;height:110px;transition:height .6s cubic-bezier(.2,.7,.2,1)}.step.on{height:440px}.step .vlabel{writing-mode:horizontal-tb;transform:none;left:70px;bottom:auto;top:18px;font-size:22px}.mosaic{height:auto;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:220px}.mosaic .ph:first-child{grid-column:span 2;grid-row:span 1;height:380px}.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:220px}}
+@media (max-width:760px){.wrap{padding:0 20px}.tunnel{height:780px}.wm{font-size:30px}.hide-sm{display:none !important}.btab .bn{font-size:24px}.bento{grid-template-columns:minmax(0,1fr)}.bento > *{grid-column:auto !important;grid-row:auto !important}.lane{grid-template-columns:90px 1fr}.lane .tail{display:none}}
+
+.ttrack{position:relative;background:#08090B;height:3600px}
+.ttrack .tunnel{position:sticky;top:0;height:900px}
+.tcard .in{border-radius:12px}
+.bchip{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:6px 12px;box-shadow:0 6px 18px -6px rgba(0,0,0,.5);max-width:calc(100% - 20px);box-sizing:border-box}
+.callouts{position:absolute;left:40px;bottom:96px;z-index:5002;width:300px;height:150px;pointer-events:none}
+.callout{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:22px 26px;background:#fff;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);opacity:0;transform:translateY(14px) scale(.98);transition:opacity .5s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.callout.on{opacity:1;transform:none}
+.rail{display:flex;flex-wrap:wrap;gap:6px 16px;max-width:520px}
+.rail-i{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.42);transition:color .4s ease;padding-bottom:4px;border-bottom:1px solid transparent}
+.rail-i.on{color:#fff;border-bottom-color:#FF6B52}
+.tprog{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.08);z-index:5003}
+.tprog span{display:block;height:100%;background:#FF6B52}
+.lgcell{display:inline-flex;align-items:center;justify-content:center;width:220px;height:110px;flex:none;border:1px solid rgba(21,22,26,.08);background:#fff;border-radius:4px}
+.lgcell img{max-width:160px;max-height:58px;width:auto;height:auto}
+.mq-track.rev{animation-direction:reverse;animation-duration:52s}
+.marquee .mq-track{gap:14px;padding-right:14px}
+.tcardv{display:flex;flex-direction:column;gap:14px;text-decoration:none;color:inherit}
+.tcardv .play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(179,38,30,.92);color:#fff;display:grid;place-items:center;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.tcardv:hover .play{transform:scale(1.1)}
+.tcardv:hover img{transform:scale(1.045)}
+.pcard{display:flex;flex-direction:column;background:#fff;border:1px solid rgba(21,22,26,.08);text-decoration:none;color:inherit;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35);color:inherit}
+@media (max-width:760px){.callouts{left:20px;bottom:110px;width:240px;height:128px}.ttrack{height:2800px}.lgcell{width:170px;height:90px}}
+
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
+.ph > img,.ph > video{transition:transform 1.1s var(--ease)}
+/* flip words */
+.flip{display:inline-grid;vertical-align:bottom;overflow:hidden;padding:0 .04em .08em}
+.flip > span{grid-area:1/1;transform:translateY(105%);opacity:0;transition:transform .6s var(--ease),opacity .6s var(--ease);white-space:nowrap;text-align:center}
+.flip > span.on{transform:none;opacity:1}
+/* odometer */
+.odo{display:inline-flex;align-items:baseline;line-height:1}
+.odo .col{display:inline-block;height:1em;overflow:hidden;line-height:1}
+.odo .col > span{display:flex;flex-direction:column;transform:translateY(0);transition:transform 1.8s var(--ease)}
+.odo .col > span > i{font-style:normal;height:1em;line-height:1;display:block}
+.go .odo .col > span{transform:translateY(calc(var(--d) * -1em))}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.dots i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.12;transform:scale(.4);transition:opacity .4s var(--ease),transform .4s var(--ease);transition-delay:calc(var(--i) * 9ms)}
+.go .dots i{opacity:.95;transform:none}
+/* logo grid */
+.lgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(21,22,26,.1);border-left:1px solid rgba(21,22,26,.1)}
+.lcell{position:relative;height:150px;border:0;border-right:1px solid rgba(21,22,26,.1);border-bottom:1px solid rgba(21,22,26,.1);background:#fff;display:flex;align-items:center;justify-content:center;padding:0;cursor:default;overflow:hidden;font:inherit}
+.lcell > img.lg{max-width:150px;max-height:56px;width:auto;filter:grayscale(1);opacity:.25;transition:opacity .6s var(--ease),filter .6s var(--ease),transform .6s var(--ease);transition-delay:calc(var(--i) * 70ms)}
+.go .lcell > img.lg{opacity:1;filter:none}
+.lcell .pv{position:absolute;inset:0;opacity:0;transition:opacity .2s ease;pointer-events:none}
+.lcell .pv img{width:100%;height:100%;object-fit:cover}
+.lcell .pv span{position:absolute;left:10px;bottom:10px;background:#fff;color:#111;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
+.lcell.has{cursor:pointer}
+.lcell.has:hover .pv,.lcell.has:focus .pv,.lcell.has:focus-visible .pv{opacity:1}
+.lcell:focus-visible{outline:2px solid #B3261E;outline-offset:-2px}
+.lmobile{display:none}
+/* pinned reel */
+.reeltrack{position:relative;height:3400px;background:#0B0C0E}
+.reelpin{position:sticky;top:0;height:100vh;min-height:640px;max-height:1000px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0 64px;align-items:center;overflow:hidden}
+.rstep{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:20px 0;border-top:1px solid rgba(255,255,255,.12);opacity:.38;transition:opacity .6s var(--ease)}
+.rstep.on{opacity:1}
+.rstep .bar{grid-column:2;height:2px;background:rgba(255,255,255,.12);margin-top:10px;overflow:hidden}
+.rstep .bar i{display:block;height:100%;background:#FF6B52;transform-origin:left;transform:scaleX(var(--p,0))}
+.rstage{position:relative;height:min(82vh,820px);aspect-ratio:9/16;max-width:100%;justify-self:center;border-radius:6px;overflow:hidden;background:#111}
+.rstage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s var(--ease),transform 1.2s var(--ease)}
+.rstage video.on{opacity:1;transform:none}
+/* compare */
+.cmp{position:relative;aspect-ratio:4/5;overflow:hidden;background:#fff;border-radius:4px;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .top{position:absolute;inset:0}
+.cmp .hdl{position:absolute;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15);transform:translateX(-1px);pointer-events:none}
+.cmp .knob{position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.45)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.cmp .lbl{position:absolute;top:14px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px;pointer-events:none}
+.ptab{display:flex;align-items:center;gap:12px;width:100%;padding:10px;border:1px solid rgba(21,22,26,.12);background:#fff;border-radius:4px;cursor:pointer;font:inherit;text-align:left;transition:border-color .2s ease,transform .2s ease}
+.ptab img{width:48px;height:60px;object-fit:cover;border-radius:2px}
+.ptab.on{border-color:#B3261E;box-shadow:0 0 0 1px #B3261E}
+.ptab:hover{transform:translateY(-1px)}
+/* map */
+.mapwrap{position:relative}
+.mapwrap svg{display:block;width:100%;height:auto}
+.arc{fill:none;stroke:#FF6B52;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.2s var(--ease)}
+.go .arc{stroke-dashoffset:0}
+.arcflow{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:6 1200;opacity:0}
+.go .arcflow{opacity:.9;animation:flow 3.6s linear infinite}
+@keyframes flow{from{stroke-dashoffset:1206}to{stroke-dashoffset:0}}
+.pin{fill:#FF6B52}
+.pulse{fill:none;stroke:#FF6B52;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:pulse2 2.4s ease-out infinite}
+@keyframes pulse2{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+/* beams */
+.beam{fill:none;stroke:rgba(255,107,82,.22);stroke-width:1}
+.beamflow{fill:none;stroke:#FF6B52;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:4 160;animation:flow2 2.6s linear infinite}
+@keyframes flow2{from{stroke-dashoffset:164}to{stroke-dashoffset:0}}
+.fdot{fill:#E9E5DD;opacity:.75}
+/* sticky process */
+.sproc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 80px;align-items:start}
+.sblock{min-height:78vh;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:40px 0;opacity:.3;transition:opacity .5s var(--ease)}
+.sblock.on{opacity:1}
+.smedia{position:sticky;top:12vh;height:76vh;border-radius:6px;overflow:hidden;background:#111}
+.smedia > *{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--ease),transform 1.2s var(--ease);transform:scale(1.04)}
+.smedia > .on{opacity:1;transform:none}
+.smedia .sm-num{opacity:1;transform:none;inset:auto auto 22px 22px;width:auto;height:auto;position:absolute;z-index:2}
+/* tabs */
+.tabs{display:inline-flex;flex-wrap:wrap;gap:6px;padding:6px;background:#fff;border:1px solid rgba(21,22,26,.1);border-radius:999px}
+.tab{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:transparent;font:inherit;font-size:14px;font-weight:600;cursor:pointer;color:#57534B;transition:background .2s ease,color .2s ease}
+.tab.on{background:#15161A;color:#fff}
+/* timeline */
+.tl{position:relative}
+.tl .track{position:absolute;left:180px;top:0;bottom:0;width:2px;background:rgba(21,22,26,.1)}
+.tl .fill{position:absolute;left:180px;top:0;width:2px;background:#B3261E}
+.tlitem{display:grid;grid-template-columns:150px 60px 1fr;gap:0;padding:44px 0;align-items:start}
+.tlitem .yr{position:sticky;top:120px;font-family:'Archivo',sans-serif;font-weight:800;font-size:46px;letter-spacing:-.02em;color:rgba(21,22,26,.2);transition:color .5s var(--ease)}
+.tlitem .nd{width:14px;height:14px;border-radius:50%;background:#F5F3EF;border:2px solid rgba(21,22,26,.2);margin:16px 0 0 23px;transition:background .5s var(--ease),border-color .5s var(--ease),transform .5s var(--ease)}
+.tlitem.on .yr{color:#B3261E}
+.tlitem.on .nd{background:#B3261E;border-color:#B3261E;transform:scale(1.25)}
+/* scroll fill words */
+.fillw span{color:inherit}
+@supports (animation-timeline: view()){
+ .fillw span{animation:fillw linear both;animation-timeline:view()}
+ @keyframes fillw{from{color:rgba(255,255,255,.16)}to{color:#fff}}
+}
+/* focus cards */
+.fcards:hover .fc:not(:hover) img,.fcards:focus-within .fc:not(:focus) img{filter:blur(4px) grayscale(.4);transform:scale(.98)}
+.fc{position:relative;padding:0;border:0;background:#ddd;overflow:hidden;cursor:pointer;font:inherit;border-radius:4px}
+.fc img{width:100%;height:100%;object-fit:cover;display:block;transition:filter .3s var(--ease),transform .6s var(--ease)}
+/* lookbook */
+.lbgrid{columns:4 260px;column-gap:14px}
+.lbitem{break-inside:avoid;margin:0 0 14px;display:block;position:relative;border-radius:4px;overflow:hidden;background:#e8e4dc}
+.lbitem img{width:100%;height:auto;display:block;transition:transform .8s var(--ease)}
+.lbitem:hover img{transform:scale(1.03)}
+.lbitem figcaption{position:absolute;left:10px;right:10px;bottom:10px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.chipb{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(21,22,26,.18);background:#fff;font:inherit;font-size:13px;font-weight:600;cursor:pointer;color:#15161A;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.chipb.on{background:#15161A;color:#fff;border-color:#15161A}
+.chipd{border-color:rgba(255,255,255,.25);background:transparent;color:#fff}
+.chipd.on{background:#FF6B52;border-color:#FF6B52;color:#111}
+/* dock + brief */
+.dock{position:fixed;right:20px;bottom:20px;z-index:9000;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.dock a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 14px 34px -12px rgba(0,0,0,.5);transition:transform .2s ease}
+.dock a:hover{transform:translateY(-2px)}
+.dock .wa{background:#0B0C0E;color:#fff}
+.dock .wa svg{color:#25D366}
+.dock .up{background:#B3261E;color:#fff}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:150px;padding:20px;border:1.5px dashed rgba(255,255,255,.3);border-radius:6px;text-align:center;cursor:pointer;transition:border-color .2s ease,background .2s ease}
+.drop:hover,.drop.over{border-color:#FF6B52;background:rgba(255,107,82,.06)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.cert{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:120px;padding:18px 12px;border:1px solid rgba(21,22,26,.12);background:#fff;text-align:center}
+.cert b{font-family:'Archivo',sans-serif;font-weight:800;font-size:24px;letter-spacing:.02em}
+@media (prefers-reduced-motion: reduce){
+ .flip > span,.odo .col > span,.dots i,.lcell > img.lg,.arc,.rstage video,.smedia > *,.tlitem .yr,.tlitem .nd{transition:none !important}
+ .arcflow,.beamflow,.pulse,.fillw span{animation:none !important}
+ .arc{stroke-dashoffset:0}
+}
+@media (max-width:900px){
+ .reelpin{grid-template-columns:1fr;align-content:center;gap:20px;padding:80px 20px 30px}
+ .rstage{height:52vh}
+ .reeltrack{height:2400px}
+ .sproc{grid-template-columns:1fr}
+ .smedia{position:relative;top:0;height:60vw;order:-1}
+ .sblock{min-height:auto;opacity:1}
+ .lgrid{display:none}.lmobile{display:block}
+ .tl .track,.tl .fill{left:20px}.tlitem{grid-template-columns:0 40px 1fr}.tlitem .yr{position:static;font-size:30px;grid-column:3}
+}
+
+/* sustainability float (Shahi-style side tab) */
+.sfloat{position:fixed;left:0;top:50%;z-index:8999;display:flex;align-items:center;transform:translateY(-50%)}
+.sf-tab{writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;gap:10px;padding:18px 11px;border:0;border-radius:0 10px 10px 0;background:#1F3B2B;color:#fff;font:inherit;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;box-shadow:0 14px 34px -14px rgba(0,0,0,.55);transition:background .3s var(--ease)}
+.sf-tab svg{transform:rotate(90deg);color:#9FD3A8}
+.sf-tab:hover{background:#2A4E3A}
+.sf-card{position:absolute;left:46px;top:50%;width:320px;padding:24px 24px 22px;background:#1F3B2B;color:#fff;border-radius:10px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:14px;opacity:0;pointer-events:none;transform:translate(-14px,-50%);transition:opacity .35s var(--ease),transform .45s var(--ease)}
+.sf-card::before{content:'';position:absolute;left:-16px;top:0;bottom:0;width:16px}
+.sfloat.open .sf-card{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
+@media (hover:hover){.sfloat:hover .sf-card{opacity:1;pointer-events:auto;transform:translate(0,-50%)}}
+.sf-logos{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.sf-logos span{background:#fff;border-radius:6px;height:46px;display:flex;align-items:center;justify-content:center;padding:6px}
+.sf-logos img{max-width:100%;max-height:34px;width:auto;height:auto}
+/* certification logos */
+.cert img{max-height:62px;max-width:118px;width:auto;height:auto;margin-bottom:6px}
+.cert .nm{font-weight:700;font-size:13px}
+/* animated testimonials */
+.atest{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:48px 88px;align-items:center}
+.atstack{position:relative;aspect-ratio:4/5;width:100%}
+.atstack img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:18px;transform:rotate(var(--r)) scale(.93);opacity:.55;z-index:1;filter:saturate(.7);transition:transform .7s var(--ease),opacity .5s var(--ease),filter .5s var(--ease),z-index 0s .25s}
+.atstack img.on{transform:none;opacity:1;z-index:5;filter:none;animation:athop .7s var(--ease)}
+@keyframes athop{0%{transform:rotate(var(--r)) scale(.93)}45%{transform:translateY(-36px) rotate(0) scale(1)}100%{transform:none}}
+.atq{display:grid}
+.atquote{grid-area:1/1;display:flex;flex-direction:column;gap:18px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s}
+.atquote.on{opacity:1;visibility:visible;transition:opacity .3s ease}
+.atquote .w{display:inline-block;filter:blur(10px);opacity:0;transform:translateY(6px);transition:filter .35s var(--ease),opacity .35s var(--ease),transform .35s var(--ease);transition-delay:0s}
+.atquote.on .w{filter:none;opacity:1;transform:none;transition-delay:calc(var(--i) * 24ms)}
+.atnav{width:48px;height:48px;border-radius:50%;border:1px solid rgba(21,22,26,.18);background:#fff;display:grid;place-items:center;cursor:pointer;color:#15161A;transition:background .2s ease,color .2s ease}
+.atnav:hover{background:#15161A;color:#fff}
+/* infinite moving press cards */
+.imc{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.imc-track{display:flex;gap:16px;width:max-content;padding:8px 0;animation:imscroll 70s linear infinite}
+.imc:hover .imc-track,.imc:focus-within .imc-track{animation-play-state:paused}
+@keyframes imscroll{to{transform:translateX(calc(-50% - 8px))}}
+.imcard{position:relative;flex:none;width:400px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:28px;background:#fff;border:1px solid rgba(21,22,26,.09);border-radius:6px;text-decoration:none;color:#15161A;overflow:hidden;isolation:isolate}
+.imcard .pv{position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .45s var(--ease)}
+.imcard .pv img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s var(--ease)}
+.imcard .pv::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,14,.35),rgba(11,12,14,.9))}
+.imcard .lg{height:34px;display:flex;align-items:center}
+.imcard .lg img{max-height:30px;max-width:190px;width:auto;transition:filter .3s ease}
+.imcard .hd{font-family:'Archivo',sans-serif;font-weight:700;font-size:23px;line-height:1.2;transition:color .3s ease}
+.imcard .rd{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#B3261E;display:inline-flex;gap:8px;align-items:center;transition:color .3s ease}
+.imcard:hover .pv,.imcard:focus-visible .pv{opacity:1}
+.imcard:hover .pv img,.imcard:focus-visible .pv img{transform:none}
+.imcard:hover .hd,.imcard:focus-visible .hd{color:#fff}
+.imcard:hover .rd,.imcard:focus-visible .rd{color:#FF6B52}
+.imcard:hover .lg img,.imcard:focus-visible .lg img{filter:brightness(0) invert(1)}
+/* curved gallery */
+.cgal{position:relative;background:#0B0C0E;color:#fff;overflow:hidden;padding:140px 0 120px}
+.cg-stage{position:relative;height:640px;margin-top:40px;cursor:grab;touch-action:pan-y;user-select:none}
+.cg-word{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(160px,30vw,460px);line-height:.8;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);white-space:nowrap;pointer-events:none}
+.cg-item{position:absolute;left:50%;top:40px;width:300px;margin-left:-150px;transform-origin:50% 50%;will-change:transform}
+.cg-item .ph{aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#222}
+.cg-item img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.cg-item figcaption{display:flex;flex-direction:column;gap:3px;padding-top:14px;text-align:center}
+/* masked heading */
+.mh-mask{position:relative;display:block;isolation:isolate;overflow:hidden;border-radius:4px}
+.mh-mask video{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover}
+.mh-text{position:relative;display:block;background:#0B0C0E;color:#fff;mix-blend-mode:multiply;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(84px,19.5vw,320px);line-height:.84;letter-spacing:-.035em;padding:.04em 0 .08em;animation:mhin 1.4s var(--ease) both}
+.mh-line{position:absolute;inset:0;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(84px,19.5vw,320px);line-height:.84;letter-spacing:-.035em;padding:.04em 0 .08em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.28);pointer-events:none;animation:mhin 1.4s var(--ease) both}
+@keyframes mhin{from{transform:scale(1.12);opacity:0}to{transform:none;opacity:1}}
+/* magic bento */
+.mbento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(230px,auto);gap:12px}
+.mbento .vc{position:relative;display:flex;flex-direction:column;gap:14px;padding:30px;background:#15171B;border-radius:14px;overflow:hidden;--x:-999px;--y:-999px}
+.mbento .vc::before{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at var(--x) var(--y),rgba(255,107,82,.13),transparent 45%);pointer-events:none}
+.mbento .vc::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(280px circle at var(--x) var(--y),rgba(255,107,82,.85),rgba(255,255,255,.06) 55%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+.mbento .vc > *{position:relative}
+.mbento .v0{grid-column:span 2;grid-row:span 2;justify-content:flex-end}
+.mbento .v3{grid-column:span 2}
+.mbento .v4{grid-column:span 4}
+.mbento .proof{margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#FF6B52}
+/* scroll stack */
+.sstack{position:relative;display:flex;flex-direction:column;gap:0}
+.sscard{position:sticky;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:520px;border-radius:18px;overflow:hidden;transform-origin:50% 0;box-shadow:0 -20px 60px -30px rgba(0,0,0,.35);margin-bottom:36vh;will-change:transform}
+.sscard:last-child{margin-bottom:0}
+.sscard .tx{padding:52px 48px;display:flex;flex-direction:column;gap:20px;justify-content:space-between}
+.sscard .im{position:relative;min-height:320px}
+.sscard .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* 3d marquee */
+.m3d{position:relative;height:760px;overflow:hidden;border-radius:10px}
+.m3d-plane{position:absolute;left:50%;top:50%;width:1500px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;transform:translate(-50%,-50%) rotateX(55deg) rotateZ(-45deg);transform-style:preserve-3d}
+.m3d-col{display:flex;flex-direction:column;gap:22px;animation:m3dup 11s var(--ease) infinite alternate}
+.m3d-col:nth-child(even){animation-name:m3ddn;animation-duration:15s}
+@keyframes m3dup{from{transform:translateY(0)}to{transform:translateY(110px)}}
+@keyframes m3ddn{from{transform:translateY(60px)}to{transform:translateY(-80px)}}
+.m3d-t{aspect-ratio:970/700;border-radius:10px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 40px -20px rgba(0,0,0,.6);transition:transform .4s var(--ease)}
+.m3d-t:hover{transform:translateY(-10px)}
+.m3d-t.lg img{max-width:72%;max-height:72%;width:auto;height:auto}
+.m3d-t.ph img{width:100%;height:100%;object-fit:cover}
+.awl{display:flex;flex-direction:column}
+.awl li{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:13px 0;border-top:1px solid rgba(255,255,255,.12);font-size:16px}
+/* animated tooltip avatars */
+.avrow{display:flex;flex-wrap:wrap;justify-content:center;padding:70px 20px 0}
+.av{position:relative;width:96px;height:96px;margin:0 -9px 30px;padding:0;border-radius:50%;border:3px solid #fff;background:#ddd;cursor:pointer;transition:transform .35s var(--ease);z-index:1}
+.av img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.av:hover,.av:focus-visible,.av.on{transform:translateY(-8px) scale(1.1);z-index:10}
+.av:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
+.avtip{position:absolute;bottom:calc(100% + 12px);left:50%;display:flex;flex-direction:column;gap:2px;align-items:center;padding:9px 14px;background:#0B0C0E;color:#fff;border-radius:8px;white-space:nowrap;pointer-events:none;opacity:0;transform:translateX(-50%) translateY(12px) scale(.6) rotate(var(--rot,0deg));transition:opacity .2s ease,transform .45s var(--ease)}
+.avtip::after{content:'';position:absolute;left:50%;bottom:-5px;width:10px;height:10px;margin-left:-5px;background:#0B0C0E;transform:rotate(45deg)}
+.avtip b{font-size:14px;font-weight:600}
+.avtip span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#FF6B52}
+.av:hover .avtip,.av:focus-visible .avtip,.av.on .avtip{opacity:1;transform:translateX(-50%) translateY(0) scale(1) rotate(var(--rot,0deg))}
+/* crafts map */
+.cmap{position:relative;width:100%;max-width:600px;justify-self:center}
+.cmap svg{display:block;width:100%;height:auto}
+.cpin{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;padding:0;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;opacity:0;transform:scale(.4);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--i) * 60ms)}
+.crgo .cpin{opacity:1;transform:none}
+.cpin i{width:12px;height:12px;border-radius:50%;background:#FF6B52;box-shadow:0 0 0 3px rgba(255,107,82,.25);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.cpin:hover i,.cpin:focus-visible i{transform:scale(1.35)}
+.cpin.on i{transform:scale(1.5);background:#fff;box-shadow:0 0 0 6px rgba(255,107,82,.55)}
+.cpin .lb{position:absolute;left:30px;top:50%;transform:translateY(-50%);white-space:nowrap;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(11,12,14,.75);padding:4px 7px;border-radius:4px;opacity:0;transition:opacity .2s ease;pointer-events:none}
+.cpin:hover .lb,.cpin:focus-visible .lb,.cpin.on .lb{opacity:1}
+.crchip{border-color:rgba(255,255,255,.25);background:transparent;color:#fff;text-transform:none;letter-spacing:0;font-size:14px}
+.crchip.on{background:#FF6B52;border-color:#FF6B52;color:#111}
+@media (prefers-reduced-motion: reduce){
+ .imc-track,.m3d-col,.atstack img.on,.mh-text,.mh-line{animation:none !important}
+ .imc{overflow-x:auto}
+ .atquote .w,.cpin{transition:none !important}
+}
+@media (max-width:900px){
+ .atest{grid-template-columns:1fr}.atstack{max-width:340px;margin:0 auto}
+ .imcard{width:300px;min-height:240px;padding:22px}.imcard .hd{font-size:19px}
+ .cg-stage{height:480px}.cg-item{width:210px;margin-left:-105px}
+ .mbento{grid-template-columns:1fr}.mbento .v0,.mbento .v3,.mbento .v4{grid-column:auto;grid-row:auto}
+ .sscard{grid-template-columns:1fr;min-height:0;margin-bottom:22vh}.sscard .tx{padding:30px 26px}.sscard .im{min-height:220px}
+ .m3d{height:520px}.m3d-plane{width:1000px}
+ .av{width:70px;height:70px;margin:0 -7px 24px}
+ .sf-card{width:270px}
+ .sf-tab{padding:14px 8px;font-size:10px}
+}
+
+/* values (lal10.com content) */
+.vgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vcard{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:28px;align-items:center;padding:18px;background:#15171B;border-radius:14px}
+.vcard.vfeat{grid-column:1 / -1;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;padding:22px}
+.vcard .vm{width:100%;border-radius:10px;overflow:hidden;background:#0B0C0E}
+.vcard .vm img,.vcard .vm video{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.vcard:hover .vm img,.vcard:hover .vm video{transform:scale(1.03)}
+.vcard .vtx{display:flex;flex-direction:column;gap:12px;padding-right:12px;opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i) * 110ms)}
+.vgo .vcard .vtx{opacity:1;transform:none}
+.vcard .vn{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#8A857C}
+.vcard .vname{margin:0;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(32px,3vw,48px);line-height:.95;letter-spacing:-.02em;color:#fff}
+.vcard.vfeat .vname{font-size:clamp(44px,4.6vw,76px)}
+.vcard .vsub{margin:4px 0 0;font-size:17px;font-weight:600;line-height:1.35;color:#FF6B52}
+.vcard .vdesc{margin:0;font-size:15px;line-height:1.6;color:#BDB9B0}
+@media (max-width:1100px){.vgrid2{grid-template-columns:1fr}}
+@media (max-width:640px){.vcard,.vcard.vfeat{grid-template-columns:1fr;gap:18px}}
+@media (prefers-reduced-motion: reduce){.vcard .vtx{opacity:1;transform:none;transition:none}}
+</style>
+</helmet>
+<div style="width:100%;min-height:900px;background:#F5F3EF;color:#15161A;overflow-x:clip;position:relative">
+<header style="position:absolute;top:0;left:0;right:0;z-index:40;color:#fff">
+<div class="wrap" style="max-width:1440px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 32px;padding-top:24px;padding-bottom:24px">
+<a href="Main.dc.html" aria-label="The Manufacturing House home" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:14px">
+<img src="/_blob/541a8c82e6004b2eb14c6eebcaa5dea8" alt="Lal10" style="height:44px;width:auto">
+<span style="display:flex;flex-direction:column;line-height:1.05;gap:5px"><span style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;font-stretch:118%;letter-spacing:0.04em">THE MANUFACTURING HOUSE</span><span class="mono" style="font-size:9.5px;letter-spacing:.32em;opacity:.75">by Lal10 · India</span></span>
+</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center"><a href="Main.dc.html" class="navlink">Home</a><a href="About.dc.html" class="navlink on">About</a><a href="Manufacturing.dc.html" class="navlink">Manufacturing</a><a href="Lookbook.dc.html" class="navlink">Lookbook</a><a href="Team.dc.html" class="navlink">Team</a><a href="Investors.dc.html" class="navlink">Investors</a></nav>
+<a href="#start" class="btn btn-red" style="min-height:44px;padding:0 20px">Start a project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+</div>
+</header>
+<section style="position:relative;height:820px;background:#0B0C0E;color:#fff;overflow:hidden">
+<img src="/_blob/7936bb332ea50f6dcd60f57450659693" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" loading="lazy" decoding="async">
+<div class="shade" style="background:linear-gradient(180deg,rgba(8,9,11,.72) 0%,rgba(8,9,11,.25) 38%,rgba(8,9,11,.88) 100%)"></div>
+<div class="wrap" style="position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:26px;padding-bottom:76px">
+<p class="mono eyebrow" style="color:#FF6B52">About us</p>
+<h1 class="disp" style="font-size:clamp(52px,8vw,128px);color:#fff;max-width:1100px">We started as tailors. We still think like them.</h1>
+<p class="lede" style="max-width:640px;color:#DAD6CE;font-size:19px">Our founding family has cut and stitched garments in Bhavnagar, Gujarat for generations. The Manufacturing House brings that tailor’s eye to production at the scale of the world’s biggest brands.</p>
+</div>
+</section>
+<section style="padding:0;background:#0B0C0E;color:#fff"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr))">
+<div style="padding:120px 64px;display:flex;flex-direction:column;gap:26px;border-right:1px solid rgba(255,255,255,.1)">
+<p class="mono eyebrow" style="color:#FF6B52">Our mission</p>
+<h2 class="disp" style="font-size:clamp(44px,5vw,82px);color:#fff">Put every Indian factory on the world’s runway.</h2>
+<p class="lede" style="color:#D9D5CD;max-width:560px">We’re providing a <span style="color:#FF6B52;font-weight:600">sustainable livelihood</span> to India’s rural and semi-urban MSMEs, fuelled by digitization: market access, finance, raw materials and design intelligence that let a small factory in Panipat compete with anyone, anywhere.</p>
+</div>
+<div style="padding:120px 64px;display:flex;flex-direction:column;gap:26px;background:#15171B">
+<p class="mono eyebrow" style="color:#FF6B52">Our vision</p>
+<h2 class="disp" style="font-size:clamp(44px,5vw,82px);color:#fff">Make India the world’s wardrobe.</h2>
+<p class="lede" style="color:#D9D5CD;max-width:560px">To grow India’s share of global exports in garments and textiles from today’s <span style="color:#FF6B52;font-weight:600">$35.8 billion to $100 billion</span>, and make ‘Made in India’ the first thing the world’s best brands look for on a label.</p>
+</div>
+</div></section>
+<section style="padding:140px 0;background:#F5F3EF"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:56px 88px;align-items:center">
+<div class="rv" style="display:flex;flex-direction:column;gap:24px">
+<p class="mono eyebrow" style="color:#B3261E">Our story</p>
+<h2 class="disp" style="font-size:clamp(42px,5vw,80px)">The journey we’ve made.</h2>
+<p class="lede">In 2017, three of us passionate about Indian crafts got together with an aim of helping rural manufacturers take their beautiful products to the world. On our journey across thousands of craft manufacturing units, we encountered one common symbol of the artisan’s tenacity to be relevant in a changing world: the humble lantern. And this is how Lal10 was born.</p>
+<p class="lede" style="color:#57534B">We are an end-to-end design-to-delivery organization with a rapidly expanding global presence and fuelled by the same mission of getting Made-in-India products the due they deserve in the world. We empower Indian MSMEs through our technology ecosystem which streamlines key components like digitization for market access, access to finance, sourcing raw material, and design intelligence for contemporary global trends to make them lean, efficient, and thus, very relevant for international markets.</p>
+</div>
+<div class="rv"><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,240px);gap:8px">
+<div class="ph" style="grid-column:span 2;grid-row:span 2"><img src="/_blob/c9bf38676fa81c7cadd767013d5f6991" alt="Lal10’s founders in a craft workshop" loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/_blob/b98cc146e2cca5cd8721f224f1d536c6" alt="Weaver at a handloom" loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/_blob/62ea0591b2ea93fdca5dcfb133aebb02" alt="Partner with coloured yarn spools" loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/_blob/0fb3325fa798b21d78ef9edbbc896b96" alt="Artisans finishing a rug" loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/_blob/840fbcc7a6890a31c6a44f807bcf4024" alt="Models in Lal10-made garments" loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/_blob/91beea02e3486f97feb4330e3c233712" alt="Lal10 office" loading="lazy" decoding="async"></div>
+</div></div>
+</div></section>
+<section style="padding:0 0 140px;background:#F5F3EF"><div class="wrap">
+<div style="display:flex;flex-direction:column;border-bottom:1px solid rgba(21,22,26,.14)">
+<div class="rv" style="display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:28px;padding:36px 0;border-top:1px solid rgba(21,22,26,.14)"><span class="disp" style="font-size:44px;color:#B3261E">2015</span><div style="display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Archivo',sans-serif;font-weight:700;font-size:28px">The first idea</h3><p style="margin:0;font-size:16px;line-height:1.65;color:#57534B;max-width:720px">While still in college, our founder set out to build a “Flipkart of artisanal products” to put India’s makers in front of buyers.</p></div></div>
+<div class="rv" style="display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:28px;padding:36px 0;border-top:1px solid rgba(21,22,26,.14)"><span class="disp" style="font-size:44px;color:#B3261E">2017</span><div style="display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Archivo',sans-serif;font-weight:700;font-size:28px">Lal10 is founded</h3><p style="margin:0;font-size:16px;line-height:1.65;color:#57534B;max-width:720px">Lal10 launches as a B2B marketplace connecting artisan clusters and textile makers with global buyers.</p></div></div>
+<div class="rv" style="display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:28px;padding:36px 0;border-top:1px solid rgba(21,22,26,.14)"><span class="disp" style="font-size:44px;color:#B3261E">2020</span><div style="display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Archivo',sans-serif;font-weight:700;font-size:28px">Going global</h3><p style="margin:0;font-size:16px;line-height:1.65;color:#57534B;max-width:720px">Offices in the US and Japan. Product placed with off-price retail including Ross, Burlington, HomeGoods and Marshalls, and on marketplaces across the US, EU, India, the Middle East and Japan.</p></div></div>
+<div class="rv" style="display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:28px;padding:36px 0;border-top:1px solid rgba(21,22,26,.14)"><span class="disp" style="font-size:44px;color:#B3261E">Today</span><div style="display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Archivo',sans-serif;font-weight:700;font-size:28px">The Manufacturing House</h3><p style="margin:0;font-size:16px;line-height:1.65;color:#57534B;max-width:720px">A full-stack cloud manufacturer: 180+ certified factories, AI-led design and a house of brands of our own. This is how brands now work with us.</p></div></div>
+</div></div></section>
+
+<section class="vvals {{ valGo }}" style="padding:140px 0;background:#0B0C0E;color:#fff"><div class="wrap" style="display:flex;flex-direction:column;gap:56px">
+<div class="rv" style="display:flex;flex-wrap:wrap;gap:28px 80px;justify-content:space-between;align-items:flex-end">
+<div style="flex:1 1 560px;display:flex;flex-direction:column;gap:26px;max-width:860px"><p class="mono eyebrow" style="color:#FF6B52">Our values</p><h2 class="disp" style="font-size:clamp(42px,5.6vw,92px);color:#fff">What drives us forward.</h2></div>
+
+</div>
+<div class="vgrid2"><article class="vcard vfeat" style="--i:0"><div class="vm" style="aspect-ratio:1.3178"><video class="lzv " data-src="/_blob/b419f6200ca02ba9094bb2d394fa8ebf" poster="/_blob/5bfe7f96eb6a2ebcaf7172a4012f43cf" muted="true" loop="true" playsinline="true" preload="none" aria-hidden="true" style=""></video></div><div class="vtx"><span class="vn">01</span><h3 class="vname">Innovation</h3><p class="vsub">We innovate for India through tech</p><p class="vdesc">Through the power of technology, we remove the unnecessary and outdated systemic barriers for Indian MSMEs, making them competitive for the global world</p></div></article><article class="vcard" style="--i:1"><div class="vm" style="aspect-ratio:1.0000"><img src="/_blob/b965ffc73e7c8229571859e70d8d4a29" alt="Win-win for all" loading="lazy" decoding="async" style=""></div><div class="vtx"><span class="vn">02</span><h3 class="vname">Win-win for all</h3><p class="vsub">High Quality. Low Prices. Higher Margins</p><p class="vdesc">Complete visibility and transparency at each step of the supply chain ensures we get the best quality of products for our buyers at the lowest prices. By freeing the system from the clutches of middle men, we also consistently get higher margins for our manufacturers.</p></div></article><article class="vcard" style="--i:2"><div class="vm" style="aspect-ratio:1.0000"><img src="/_blob/0d2a629b6e8e907fc95a131d19bd0705" alt="Passion" loading="lazy" decoding="async" style=""></div><div class="vtx"><span class="vn">03</span><h3 class="vname">Passion</h3><p class="vsub">Dreaming it. Doing it</p><p class="vdesc">Someone wonderful (Jobs ;)) once said and we concur – ‘People with passion can change the world’</p></div></article><article class="vcard" style="--i:3"><div class="vm" style="aspect-ratio:1.0000"><img src="/_blob/0cf7768a8f64fd68a0a7c12b837f9e40" alt="Empathy" loading="lazy" decoding="async" style=""></div><div class="vtx"><span class="vn">04</span><h3 class="vname">Empathy</h3><p class="vsub">Showing up for Bharat</p><p class="vdesc">We run Lal10 with a lot of empathy, which is the core value necessary to understand the challenges and innovations required for rural manufacturers</p></div></article><article class="vcard" style="--i:4"><div class="vm" style="aspect-ratio:1.0000"><img src="/_blob/bf4a1c33738c2a57ac631534455f2811" alt="Trust" loading="lazy" decoding="async" style=""></div><div class="vtx"><span class="vn">05</span><h3 class="vname">Trust</h3><p class="vsub">What brings it all together</p><p class="vdesc">We work hard to build trust with each of our stakeholders - our manufacturers, buyers, employees and investors – allowing us to move forward swiftly in a sure footed manner</p></div></article></div>
+</div></section>
+<section style="padding:140px 0 160px;background:#F5F3EF"><div class="wrap" style="display:flex;flex-direction:column;gap:64px">
+<div class="rv" style="display:flex;flex-wrap:wrap;gap:28px 80px;justify-content:space-between;align-items:flex-end">
+<div style="flex:1 1 560px;display:flex;flex-direction:column;gap:26px;max-width:860px"><p class="mono eyebrow" style="color:#B3261E">What we run</p><h2 class="disp" style="font-size:clamp(42px,5.6vw,92px);color:#15161A">Three engines. One house.</h2></div>
+<div style="flex:1 1 360px;max-width:460px;display:flex;flex-direction:column;gap:22px;align-items:flex-start"><p class="lede" style="color:#57534B;font-size:17px">Manufacturing, technology and brands, each making the others sharper.</p></div>
+</div>
+<div class="sstack"><article class="sscard" style="top:calc(110px + 0px);background:#0B0C0E;color:#fff"><div class="tx"><span class="disp" style="font-size:96px;line-height:.8;color:#fff;opacity:.9">01</span><div style="display:flex;flex-direction:column;gap:16px"><h3 class="disp" style="font-size:clamp(38px,4vw,62px);color:#fff">Cloud manufacturing</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#A9A59C;max-width:520px">Our FOCO model plugs brands into 180+ certified MSME factories with zero working capital tied up in plant. We plan, source, produce and inspect; the network flexes with your order book.</p></div></div><div class="im"><img src="/_blob/90c739e35d4987b0f38629060986c4e9" alt="Cloud manufacturing" loading="lazy" decoding="async" style=""></div></article><article class="sscard" style="top:calc(110px + 30px);background:#FF6B52;color:#111"><div class="tx"><span class="disp" style="font-size:96px;line-height:.8;color:#111;opacity:.9">02</span><div style="display:flex;flex-direction:column;gap:16px"><h3 class="disp" style="font-size:clamp(38px,4vw,62px);color:#111">TheFashionOS</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#2A1C18;max-width:520px">AI-led trend intelligence and a design-to-delivery platform that compresses concept-to-shelf to around 35 days, so you buy closer to what customers want now.</p></div></div><div class="im"><img src="/_blob/b81a50380a611260896c9f37d142f5cd" alt="TheFashionOS" loading="lazy" decoding="async" style=""></div></article><article class="sscard" style="top:calc(110px + 60px);background:#EAE5DB;color:#15161A"><div class="tx"><span class="disp" style="font-size:96px;line-height:.8;color:#15161A;opacity:.9">03</span><div style="display:flex;flex-direction:column;gap:16px"><h3 class="disp" style="font-size:clamp(38px,4vw,62px);color:#15161A">House of Brands</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#57534B;max-width:520px">We build our own labels too, including MuscleMind (premium activewear) and Rushd (value activewear). Everything we learn selling our own product goes into making yours.</p></div></div><div class="im"><img src="/_blob/db7239278e7ddd8bb243b1addb1aa917" alt="House of Brands" loading="lazy" decoding="async" style=""></div></article></div>
+</div></section>
+<section style="padding:140px 0;background:#EAE5DB"><div class="wrap" style="display:flex;flex-direction:column;gap:56px">
+<div class="rv" style="display:flex;flex-wrap:wrap;gap:28px 80px;justify-content:space-between;align-items:flex-end">
+<div style="flex:1 1 560px;display:flex;flex-direction:column;gap:26px;max-width:860px"><p class="mono eyebrow" style="color:#B3261E">We are in the news</p><h2 class="disp" style="font-size:clamp(42px,5.6vw,92px);color:#15161A">Awards &amp; recognitions.</h2></div>
+<div style="flex:1 1 360px;max-width:460px;display:flex;flex-direction:column;gap:22px;align-items:flex-start"><p class="lede" style="color:#57534B;font-size:17px">Recognised by India’s leading business, impact and entrepreneurship platforms.</p></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px;align-items:stretch">
+<figure class="ph rv" style="margin:0;min-height:520px"><img src="/_blob/197d571b942ca48af4a8b67cc70e62d5" alt="Lal10 founders receiving the Forbes India 30 Under 30 award" loading="lazy" decoding="async"><figcaption class="cap"><span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Archivo',sans-serif;font-weight:700;font-size:22px">Forbes 30 Under 30</span><span style="font-size:14px;color:#D9D5CD">Lal10’s founders on stage at the Forbes India 30 Under 30 awards</span></span></figcaption></figure>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px"><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/5756a2ae153839973fa06e346e18042a" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">Winners of ET Power of Ideas</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/70775cab1efa43c7f7037e474f6b2ead" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">SOCAP 17/18 Scholarship recipient</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/17ce0313ef50ef927ddbcb77ece0cb84" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">Winners of IIM-A Master Plan</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/9c54e6fc186756f78b6fd4f9234951ae" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">Winners at AFI Silicon Valley Trek</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/b0e9d43037a13bb39b83a1874e202ec8" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">Forbes Asia 30 Under 30 2020</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/bc16d1a804b959caca611e1222539286" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">Grey Matter Capital Calibrator 2019</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/df6c59f3aa67deaa7c4eea167d129cf0" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">Entrepreneur India 35 Under 35 2021</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/4706c22f5ae093bc0e8efeb45b5c7b58" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">Winners at Scotland India Impact Link</span></div><div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:26px 18px;background:#fff;border:1px solid rgba(21,22,26,.08)"><span style="height:96px;display:flex;align-items:center;justify-content:center"><img src="/_blob/2f7e1a8185c0b8ca3149b84b71d46024" alt="" style="max-height:92px;max-width:170px;width:auto" loading="lazy" decoding="async"></span><span style="font-size:14px;line-height:1.45;color:#15161A;font-weight:500">GSBI Accelerator 2018</span></div></div>
+</div></div></section>
+<section id="start" style="background:#0B0C0E;color:#fff;padding:130px 0 60px;border-top:1px solid rgba(255,255,255,.08)">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:56px 80px;align-items:start">
+<div style="display:flex;flex-direction:column;gap:26px">
+<p class="mono eyebrow" style="color:#FF6B52">Start a project</p>
+<h2 class="disp" style="font-size:clamp(48px,6.6vw,110px);color:#fff">Send us a tech pack.<br><span style="color:#FF6B52">We’ll send back a sample.</span></h2>
+<p class="lede" style="color:#A9A59C;max-width:520px">Four taps and a file. A merchandiser replies within one working day with costing, MOQ and a sampling slot. Low MOQs from 25 units per style on select designs.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a href="https://wa.me/919667405701?text=Hi%20The%20Manufacturing%20House%2C%20I%27d%20like%20to%20discuss%20a%20production%20order." target="_blank" rel="noopener" class="btn btn-ghost" style="color:#fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"></path></svg> WhatsApp the team</a><a href="tel:+918586069646" class="btn btn-ghost" style="color:#fff">+91 85860 69646</a></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;background:#15171B;padding:30px 32px;border-radius:6px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:12px"><span class="mono" style="font-size:11px;color:#fff">Your brief</span><span class="mono" style="font-size:11px;color:#FF6B52">{{ briefCount }} / 5 done</span></div>
+<div style="display:grid;grid-template-columns:150px 1fr;gap:12px 20px;align-items:center;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)" class="briefrow"><span class="mono" style="font-size:11px;color:#A9A59C">01 · I need</span><div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="chipb chipd {{ bf_need_0 }}" onClick="{{ pick_need_0 }}">Samples</button><button type="button" class="chipb chipd {{ bf_need_1 }}" onClick="{{ pick_need_1 }}">Production quote</button><button type="button" class="chipb chipd {{ bf_need_2 }}" onClick="{{ pick_need_2 }}">Both</button></div></div><div style="display:grid;grid-template-columns:150px 1fr;gap:12px 20px;align-items:center;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)" class="briefrow"><span class="mono" style="font-size:11px;color:#A9A59C">02 · Making</span><div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="chipb chipd {{ bf_cat_0 }}" onClick="{{ pick_cat_0 }}">Shirts</button><button type="button" class="chipb chipd {{ bf_cat_1 }}" onClick="{{ pick_cat_1 }}">Tops</button><button type="button" class="chipb chipd {{ bf_cat_2 }}" onClick="{{ pick_cat_2 }}">Dresses</button><button type="button" class="chipb chipd {{ bf_cat_3 }}" onClick="{{ pick_cat_3 }}">Tees &amp; knits</button><button type="button" class="chipb chipd {{ bf_cat_4 }}" onClick="{{ pick_cat_4 }}">Bottoms</button><button type="button" class="chipb chipd {{ bf_cat_5 }}" onClick="{{ pick_cat_5 }}">Soft-home</button></div></div><div style="display:grid;grid-template-columns:150px 1fr;gap:12px 20px;align-items:center;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)" class="briefrow"><span class="mono" style="font-size:11px;color:#A9A59C">03 · Units per style</span><div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="chipb chipd {{ bf_qty_0 }}" onClick="{{ pick_qty_0 }}">25–100</button><button type="button" class="chipb chipd {{ bf_qty_1 }}" onClick="{{ pick_qty_1 }}">100–500</button><button type="button" class="chipb chipd {{ bf_qty_2 }}" onClick="{{ pick_qty_2 }}">500–2,000</button><button type="button" class="chipb chipd {{ bf_qty_3 }}" onClick="{{ pick_qty_3 }}">2,000+</button></div></div><div style="display:grid;grid-template-columns:150px 1fr;gap:12px 20px;align-items:center;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)" class="briefrow"><span class="mono" style="font-size:11px;color:#A9A59C">04 · Ship to</span><div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="chipb chipd {{ bf_ship_0 }}" onClick="{{ pick_ship_0 }}">United States</button><button type="button" class="chipb chipd {{ bf_ship_1 }}" onClick="{{ pick_ship_1 }}">UK &amp; EU</button><button type="button" class="chipb chipd {{ bf_ship_2 }}" onClick="{{ pick_ship_2 }}">Middle East</button><button type="button" class="chipb chipd {{ bf_ship_3 }}" onClick="{{ pick_ship_3 }}">Japan</button><button type="button" class="chipb chipd {{ bf_ship_4 }}" onClick="{{ pick_ship_4 }}">India</button><button type="button" class="chipb chipd {{ bf_ship_5 }}" onClick="{{ pick_ship_5 }}">Elsewhere</button></div></div>
+<div style="padding:18px 0;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:12px">
+<span class="mono" style="font-size:11px;color:#A9A59C">05 · Tech pack, CAD or reference</span>
+<label class="drop {{ dropOver }}" onDragOver="{{ onDragOver }}" onDragLeave="{{ onDragLeave }}" onDrop="{{ onDrop }}"><input type="file" accept=".pdf,.ai,.png,.jpg,.jpeg,.xlsx,.zip" onChange="{{ onFile }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"></path><path d="M6 10l6-6 6 6"></path><path d="M4 20h16"></path></svg><span style="font-weight:600">{{ fileLabel }}</span><span style="font-size:13px;color:#A9A59C">PDF, AI, Excel, images or a zip · drag it here or tap to choose</span></label>
+</div>
+<a href="{{ briefHref }}" class="btn btn-red" style="margin-top:8px;justify-content:space-between">Send brief to merchandising <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+<p style="margin:6px 0 0;font-size:12.5px;color:#A9A59C">Opens your email with the brief filled in. Attach the file there, or WhatsApp it to us.</p>
+</div>
+</div></section><footer style="background:#0B0C0E;color:#fff">
+<div class="wrap" style="padding-top:40px;padding-bottom:40px;display:flex;flex-direction:column;gap:40px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;border-top:1px solid rgba(255,255,255,.16);padding-top:44px;font-size:15px;line-height:1.6">
+<div style="display:flex;flex-direction:column;gap:14px"><img src="/_blob/541a8c82e6004b2eb14c6eebcaa5dea8" alt="Lal10" loading="lazy" style="height:64px;width:auto;align-self:flex-start"><span style="color:#A9A59C">The Manufacturing House is operated by Bhagwandas Retail Pvt Ltd (Lal10). Fair Trade certified.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span class="mono" style="color:#A9A59C">Explore</span><a href="Main.dc.html" style="color:#fff;text-decoration:none">Home</a><a href="About.dc.html" style="color:#fff;text-decoration:none">About</a><a href="Manufacturing.dc.html" style="color:#fff;text-decoration:none">Manufacturing</a><a href="Lookbook.dc.html" style="color:#fff;text-decoration:none">Lookbook</a><a href="Team.dc.html" style="color:#fff;text-decoration:none">Team</a><a href="Investors.dc.html" style="color:#fff;text-decoration:none">Investors</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span class="mono" style="color:#A9A59C">Talk to us</span><a href="mailto:contact@lal10.com" style="color:#fff;text-decoration:none">contact@lal10.com</a><a href="https://wa.me/919667405701?text=Hi%20The%20Manufacturing%20House%2C%20I%27d%20like%20to%20discuss%20a%20production%20order." target="_blank" rel="noopener" style="color:#fff;text-decoration:none">WhatsApp +91 96674 05701</a><a href="tel:+918586069646" style="color:#fff;text-decoration:none">+91 85860 69646</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span class="mono" style="color:#A9A59C">Offices</span><span>India (HQ, Noida) · United States · Japan</span><span class="mono" style="color:#A9A59C;margin-top:8px">Network compliance</span><span style="display:flex;flex-wrap:wrap;gap:6px"><span style="background:#fff;border-radius:4px;height:38px;width:64px;display:flex;align-items:center;justify-content:center;padding:4px"><img src="/_blob/d26ccc906bedf3e06130d93249026392" alt="amfori BSCI" loading="lazy" style="max-width:100%;max-height:28px;width:auto"></span><span style="background:#fff;border-radius:4px;height:38px;width:64px;display:flex;align-items:center;justify-content:center;padding:4px"><img src="/_blob/dab29f27028c1a1dc1f61d0cb68f8cc4" alt="WRAP" loading="lazy" style="max-width:100%;max-height:28px;width:auto"></span><span style="background:#fff;border-radius:4px;height:38px;width:64px;display:flex;align-items:center;justify-content:center;padding:4px"><img src="/_blob/b0707a38955e0c8d11842f5e44969df6" alt="GOTS" loading="lazy" style="max-width:100%;max-height:28px;width:auto"></span><span style="background:#fff;border-radius:4px;height:38px;width:64px;display:flex;align-items:center;justify-content:center;padding:4px"><img src="/_blob/9a611b8d898152192bf5f1edb6d0572a" alt="OEKO-TEX® Standard 100" loading="lazy" style="max-width:100%;max-height:28px;width:auto"></span><span style="background:#fff;border-radius:4px;height:38px;width:64px;display:flex;align-items:center;justify-content:center;padding:4px"><img src="/_blob/f37390c5c09fefc8e7c44c2869b89ccb" alt="Sedex · SMETA" loading="lazy" style="max-width:100%;max-height:28px;width:auto"></span></span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px"><p class="mono" style="margin:0;color:#A9A59C;font-size:11px">© 2026 The Manufacturing House · themanufacturinghouse.com</p><p class="mono" style="margin:0;color:#A9A59C;font-size:11px">Made in India. Worn everywhere.</p></div>
+</div></footer>
+<div class="sfloat {{ sfOpen }}"><button type="button" class="sf-tab" onClick="{{ sfToggle }}" aria-expanded="{{ sfExp }}" aria-controls="sfcard"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16z"></path><path d="M5 21l8-8"></path></svg>Sustainability</button>
+<div class="sf-card" id="sfcard"><span class="mono" style="font-size:10.5px;color:#9FD3A8">A Greener future for all</span><span style="font-family:'Archivo',sans-serif;font-weight:800;font-size:24px;line-height:1.1">We are into Sustainable Manufacturing.</span><span style="font-size:14px;line-height:1.55;color:#DCE6DE">Eco-friendly materials, minimal fabric wastage, and factories audited to the standards below. Lal10 is Fair Trade certified.</span><div class="sf-logos"><span><img src="/_blob/d26ccc906bedf3e06130d93249026392" alt="amfori BSCI" loading="lazy"></span><span><img src="/_blob/dab29f27028c1a1dc1f61d0cb68f8cc4" alt="WRAP" loading="lazy"></span><span><img src="/_blob/b0707a38955e0c8d11842f5e44969df6" alt="GOTS" loading="lazy"></span><span><img src="/_blob/9a611b8d898152192bf5f1edb6d0572a" alt="OEKO-TEX® Standard 100" loading="lazy"></span><span><img src="/_blob/f37390c5c09fefc8e7c44c2869b89ccb" alt="Sedex · SMETA" loading="lazy"></span></div><a href="Main.dc.html#sustain" class="btn" style="background:#9FD3A8;color:#10231A;min-height:44px;justify-content:space-between">See our commitments <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div></div><div class="dock"><a href="#start" class="up" aria-label="Upload a tech pack"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"></path><path d="M6 10l6-6 6 6"></path><path d="M4 20h16"></path></svg><span class="hide-sm">Upload tech pack</span></a><a href="https://wa.me/919667405701?text=Hi%20The%20Manufacturing%20House%2C%20I%27d%20like%20to%20discuss%20a%20production%20order." class="wa" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"></path></svg><span class="hide-sm">WhatsApp us</span></a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 9000}}'>
+class Component extends DCLogic {
+  constructor(...a) { super(...a); this.state = Object.assign({ brief: {} }, {}); }
+
+  setupVideos() {
+    const vids = Array.from(document.querySelectorAll('video.lzv:not(.manual)'));
+    if (!('IntersectionObserver' in window)) { vids.forEach((v) => this.loadPlay(v)); return; }
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) this.loadPlay(e.target); else { try { e.target.pause(); } catch (x) {} } }), { rootMargin: '200px 0px' });
+    vids.forEach((v) => io.observe(v));
+    (this._off = this._off || []).push(() => io.disconnect());
+  }
+  loadPlay(v) {
+    try {
+      if (!v.getAttribute('src') && v.dataset.src) { v.src = v.dataset.src; }
+      v.muted = true; v.playsInline = true;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const p = v.play && v.play(); if (p && p.catch) p.catch(() => {});
+    } catch (x) {}
+  }
+  watchGo(sel, key, thr) {
+    const el = document.querySelector(sel); if (!el) return;
+    if (!('IntersectionObserver' in window)) { this.setState({ [key]: true }); return; }
+    const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { this.setState({ [key]: true }); io.disconnect(); } }, { threshold: thr || 0.2 });
+    io.observe(el); (this._off = this._off || []).push(() => io.disconnect());
+  }
+  onScroll(fn) { let t = 0; const h = () => { if (t) return; t = requestAnimationFrame(() => { t = 0; fn(); }); }; window.addEventListener('scroll', h, { passive: true }); window.addEventListener('resize', h); h(); (this._off = this._off || []).push(() => { window.removeEventListener('scroll', h); window.removeEventListener('resize', h); }); }
+  componentWillUnmount() { if (this._raf) cancelAnimationFrame(this._raf); if (this._tm) clearInterval(this._tm); (this._off || []).forEach((f) => f()); }
+  commonVals() {
+    const s = this.state || {}; const b = s.brief || {};
+    const BR = [["need", "I need", ["Samples", "Production quote", "Both"]], ["cat", "Making", ["Shirts", "Tops", "Dresses", "Tees &amp; knits", "Bottoms", "Soft-home"]], ["qty", "Units per style", ["25\u2013100", "100\u2013500", "500\u20132,000", "2,000+"]], ["ship", "Ship to", ["United States", "UK &amp; EU", "Middle East", "Japan", "India", "Elsewhere"]]];
+    const v = {};
+    let count = 0;
+    BR.forEach(([key, label, opts]) => {
+      if (b[key] != null) count++;
+      opts.forEach((o, oi) => { v['bf_' + key + '_' + oi] = b[key] === oi ? 'on' : ''; v['pick_' + key + '_' + oi] = () => this.setState({ brief: Object.assign({}, this.state.brief || {}, { [key]: oi }) }); });
+    });
+    if (s.file) count++;
+    v.briefCount = count;
+    v.fileLabel = s.file ? ('Attached: ' + s.file) : 'Drop your tech pack here';
+    v.dropOver = s.over ? 'over' : '';
+    v.onDragOver = (e) => { e.preventDefault(); if (!this.state.over) this.setState({ over: true }); };
+    v.onDragLeave = () => this.setState({ over: false });
+    v.onDrop = (e) => { e.preventDefault(); const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; this.setState({ over: false, file: f ? f.name : this.state.file }); };
+    v.onFile = (e) => { const f = e.target && e.target.files && e.target.files[0]; if (f) this.setState({ file: f.name }); };
+    const clean = (x) => x.replace(/&amp;/g, '&');
+    const lines = BR.map(([key, label, opts]) => label + ': ' + (b[key] != null ? clean(opts[b[key]]) : '—'));
+    lines.push('Tech pack: ' + (s.file ? s.file + ' (attached)' : 'will share'));
+    v.briefHref = 'mailto:contact@lal10.com?subject=' + encodeURIComponent('New brief — ' + (b.cat != null ? clean(BR[1][2][b.cat]) : 'production enquiry')) + '&body=' + encodeURIComponent('Hello The Manufacturing House team,\n\n' + lines.join('\n') + '\n\nBrand / company:\nName:\nTarget price:\nTimeline:\n');
+    return v;
+  }
+
+  setupMotion() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this._reduce = reduce;
+    this.setupAT(); this.setupCG(); this.setupBento(); this.setupStack(); this.setupAv(); this.setupMH();
+    if (document.querySelector('.crafts')) this.watchGo('.crafts', 'crGo', 0.25);
+    if (document.querySelector('.vvals')) this.watchGo('.vvals', 'valGo', 0.25);
+  }
+  setupAT() {
+    const el = document.querySelector('.atsec'); if (!el || this._reduce || !('IntersectionObserver' in window)) return;
+    let vis = false; const io = new IntersectionObserver((es) => { vis = es[0].isIntersecting; }, { threshold: 0.35 }); io.observe(el);
+    const t = setInterval(() => { if (vis && !this._atUser) this.setState({ atI: ((this.state.atI || 0) + 1) % 3 }); }, 5200);
+    (this._off = this._off || []).push(() => { io.disconnect(); clearInterval(t); });
+  }
+  setupCG() {
+    const stage = document.querySelector('.cg-stage'); if (!stage) return;
+    const items = Array.from(stage.querySelectorAll('.cg-item')); const N = items.length;
+    let W = 1440, sp = 340, R = 1800, off = 0, tgt = 0, drag = null, vis = true, last = 0;
+    const size = () => { W = stage.clientWidth || 1440; const iw = W < 900 ? 210 : 300; sp = iw + (W < 900 ? 26 : 44); R = Math.max(900, W * 1.25); };
+    size();
+    const render = () => {
+      const total = N * sp;
+      items.forEach((el, i) => {
+        let x = i * sp - off; x = ((x % total) + total) % total; if (x > total / 2) x -= total;
+        const a = Math.max(-1.2, Math.min(1.2, x / R));
+        const tx = Math.sin(a) * R, ty = (1 - Math.cos(a)) * R * 0.9;
+        el.style.transform = 'translate3d(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px,0) rotate(' + (a * 57.3 * 0.9).toFixed(2) + 'deg)';
+        el.style.opacity = Math.abs(x) > W * 0.75 ? '0' : '1';
+      });
+    };
+    const down = (e) => { drag = e.clientX; stage.style.cursor = 'grabbing'; };
+    const move = (e) => { if (drag == null) return; tgt -= (e.clientX - drag) * 1.1; drag = e.clientX; };
+    const up = () => { drag = null; stage.style.cursor = 'grab'; };
+    stage.addEventListener('pointerdown', down, { passive: true }); window.addEventListener('pointermove', move, { passive: true }); window.addEventListener('pointerup', up, { passive: true });
+    window.addEventListener('resize', size);
+    let io = null; if ('IntersectionObserver' in window) { io = new IntersectionObserver((es) => { vis = es[0].isIntersecting; }, { rootMargin: '100px 0px' }); io.observe(stage); }
+    let raf = 0;
+    const loop = (ts) => {
+      const dt = last ? Math.min(0.05, (ts - last) / 1000) : 0.016; last = ts;
+      if (vis) { if (!this._reduce && drag == null) tgt += 22 * dt; off += (tgt - off) * Math.min(1, dt * 5); render(); }
+      raf = requestAnimationFrame(loop);
+    };
+    render(); raf = requestAnimationFrame(loop);
+    (this._off = this._off || []).push(() => { cancelAnimationFrame(raf); if (io) io.disconnect(); stage.removeEventListener('pointerdown', down); window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); window.removeEventListener('resize', size); });
+  }
+  setupBento() {
+    const g = document.querySelector('.mbento'); if (!g) return;
+    const cards = Array.from(g.querySelectorAll('.vc'));
+    const mv = (e) => { cards.forEach((c) => { const r = c.getBoundingClientRect(); c.style.setProperty('--x', (e.clientX - r.left).toFixed(0) + 'px'); c.style.setProperty('--y', (e.clientY - r.top).toFixed(0) + 'px'); }); };
+    const lv = (e) => { if (e && e.pointerType && e.pointerType !== 'mouse') return; cards.forEach((c) => { c.style.setProperty('--x', '-999px'); c.style.setProperty('--y', '-999px'); }); };
+    g.addEventListener('pointermove', mv, { passive: true }); g.addEventListener('pointerdown', mv, { passive: true }); g.addEventListener('pointerleave', lv, { passive: true });
+    (this._off = this._off || []).push(() => { g.removeEventListener('pointermove', mv); g.removeEventListener('pointerdown', mv); g.removeEventListener('pointerleave', lv); });
+  }
+  setupStack() {
+    const cards = Array.from(document.querySelectorAll('.sscard')); if (!cards.length || this._reduce) return;
+    this.onScroll(() => {
+      const vh = window.innerHeight || 800;
+      const tops = cards.map((c) => c.getBoundingClientRect().top);
+      cards.forEach((c, i) => {
+        let depth = 0;
+        for (let j = i + 1; j < cards.length; j++) { const stick = parseFloat(getComputedStyle(cards[j]).top) || 110; depth += Math.max(0, Math.min(1, (vh - tops[j]) / Math.max(1, vh - stick))); }
+        c.style.transform = 'scale(' + (1 - depth * 0.05).toFixed(4) + ')';
+        c.style.filter = depth > 0.02 ? 'brightness(' + (1 - depth * 0.12).toFixed(3) + ')' : '';
+      });
+    });
+  }
+  setupAv() {
+    const row = document.querySelector('.avrow'); if (!row) return;
+    const mv = (e) => { const b = e.target.closest && e.target.closest('.av'); if (!b) return; const r = b.getBoundingClientRect(); b.style.setProperty('--rot', (((e.clientX - r.left) / r.width - 0.5) * 18).toFixed(1) + 'deg'); };
+    row.addEventListener('pointermove', mv, { passive: true });
+    (this._off = this._off || []).push(() => row.removeEventListener('pointermove', mv));
+  }
+  setupMH() {
+    const m = document.querySelector('.mh-mask'); if (!m || this._reduce) return;
+    const v = m.querySelector('video');
+    this.onScroll(() => { const r = m.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh)); if (v) v.style.transform = 'translateY(' + (p * 34).toFixed(1) + 'px)'; });
+  }
+  motionVals() {
+    const s = this.state || {}; const v = {};
+    v.sfOpen = s.sfOpen ? 'open' : ''; v.sfExp = s.sfOpen ? 'true' : 'false';
+    v.sfToggle = () => this.setState({ sfOpen: !this.state.sfOpen });
+    const ai = s.atI || 0; for (let i = 0; i < 3; i++) v['at' + i] = i === ai ? 'on' : '';
+    v.atNext = () => { this._atUser = true; this.setState({ atI: ((this.state.atI || 0) + 1) % 3 }); };
+    v.atPrev = () => { this._atUser = true; this.setState({ atI: ((this.state.atI || 0) + 2) % 3 }); };
+    const AV = [["Sid Yog", "Xander PE"], ["Yuji Horiguchi", "Spiral Ventures"], ["Eva Yazhari", "Beyond Capital"], ["TT Jagannathan", "TTK Prestige"], ["Nitish Mittersain", "Nazara Technologies"], ["Amit Ranjan", "Slideshare"], ["Kishore Ganji", "Astir"], ["Ishpreet Gandhi", "Stride Ventures"], ["Bikky Khosla", "TradeIndia"], ["Mekin Maheshwari", "Flipkart"], ["James Sorenson", "Sorenson Impact"], ["Vikash Mittersain", "Nazara Technologies"], ["Tom Singh", "Lesing Trust Artha"], ["Bob Noyen", "Noyen-Melendez Family"], ["Chand Das", "ITC"], ["K. Akhileshwaran", "Apollo Hospital"], ["Suresh Gupta", "Huhtamaki"], ["Suresh Kumar", "ITC Hotels"], ["Pravin Gandhi", "SeedFund"], ["Ashok Gudibandla", "Notion"], ["Adith Podhar", "Gemba Capital"], ["Akhilesh Rai", "Suprajit"], ["Shridhar N", "Pegasus FinInvest"], ["Audrey Selian", "Rianta Capital"], ["Yash Kela", "Singularity Ventures"]]; const as = s.avSel;
+    for (let i = 0; i < AV.length; i++) { v['av' + i] = i === as ? 'on' : ''; v['avp' + i] = () => { if (this.state.avSel !== i) this.setState({ avSel: i }); }; }
+    v.avCap = as != null ? AV[as][0] + ' · ' + AV[as][1] : String(AV.length) + ' individual investors';
+    const CR = [["Bandhani", "Kutch &amp; Jamnagar, Gujarat", "Tie-and-dye: thousands of tiny resist knots form the pattern."], ["Ajrakh", "Ajrakhpur, Kutch, Gujarat", "Resist block print in natural indigo and madder, printed on both sides."], ["Bhujodi", "Bhujodi, Kutch, Gujarat", "Handwoven wool and cotton with bold geometric borders."], ["Bagru", "Bagru, Rajasthan", "Hand block print with natural dyes, often on off-white grounds."], ["Dabu", "Akola, Rajasthan", "Mud-resist block print, dyed after the mud paste dries."], ["Maheshwari", "Maheshwar, Madhya Pradesh", "Light cotton-silk weaves with reversible borders."], ["Chanderi", "Chanderi, Madhya Pradesh", "Sheer silk-cotton weave with fine zari motifs."], ["Silk handloom", "Varanasi, Uttar Pradesh", "Brocade silks woven with zari on traditional looms."], ["Madhubani", "Madhubani, Bihar", "Mithila painting, carried onto print and textile."], ["Kantha", "Birbhum, West Bengal", "Running-stitch embroidery layered across the cloth."], ["Jamdani", "Phulia &amp; Shantipur, West Bengal", "Motifs woven in by hand, thread by thread, on fine muslin."], ["Ikat", "Sambalpur, Odisha", "Yarns resist-dyed before weaving, so the pattern blurs softly."], ["Pochampally", "Bhoodan Pochampally, Telangana", "Single and double ikat in sharp geometric patterns."], ["Mangalagiri", "Mangalagiri, Andhra Pradesh", "Fine handloom cotton with woven zari borders."], ["Kalamkari", "Machilipatnam, Andhra Pradesh", "Hand-painted and block-printed with natural dyes."]]; const ci = s.crSel || 0;
+    for (let i = 0; i < CR.length; i++) { v['cr' + i] = i === ci ? 'on' : ''; v['crp' + i] = () => this.setState({ crSel: i }); }
+    v.crName = CR[ci][0]; v.crPlace = CR[ci][1]; v.crDesc = CR[ci][2]; v.crIdx = String(ci + 1).padStart(2, '0') + ' / ' + String(CR.length).padStart(2, '0') + ' · Craft cluster';
+    v.crGo = s.crGo ? 'crgo' : ''; v.valGo = s.valGo ? 'vgo go' : '';
+    return v;
+  }
+
+  componentDidMount() { this.setupVideos(); if (this.setupMotion) this.setupMotion();
+
+  }
+  renderVals() {
+    const s = this.state || {}; const v = Object.assign(this.commonVals(), this.motionVals ? this.motionVals() : {});
+
+    return v;
+  }
+}
+</script>
+</body>
+</html>
