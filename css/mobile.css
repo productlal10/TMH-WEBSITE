@@ -1,0 +1,45 @@
+/* Mobile header, menu and floating-tab fixes for The Manufacturing House.
+   Desktop (wider than 900px) is unchanged. */
+.mnav-btn{display:none}
+
+@media (max-width:900px){
+  /* compact header: logo + menu button on one row */
+  header > .wrap{flex-wrap:nowrap !important;gap:12px !important;padding-top:14px !important;padding-bottom:14px !important}
+  header > .wrap > a:first-child{position:relative;z-index:2;min-width:0;gap:10px !important}
+  header > .wrap > a:first-child img{height:36px !important}
+  header > .wrap > a:first-child > span{min-width:0}
+  header > .wrap > a:first-child > span > span:first-child{font-size:clamp(11px,3.3vw,14px) !important;letter-spacing:.02em !important;white-space:nowrap}
+  header > .wrap > a:first-child > span > span:last-child{font-size:8.5px !important}
+  header nav, header > .wrap > a.btn{display:none !important}
+
+  .mnav-btn{display:inline-flex;align-items:center;justify-content:center;flex:none;margin-left:auto;width:46px;height:46px;padding:0;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(11,12,14,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;cursor:pointer;position:relative;z-index:2}
+  .mnav-btn .ic-close{display:none}
+  html.mnav-open .mnav-btn .ic-menu{display:none}
+  html.mnav-open .mnav-btn .ic-close{display:block}
+
+  /* header sticks to the top with a dark backdrop once the page is scrolled */
+  html.mnav-scrolled header{position:fixed !important;background:rgba(11,12,14,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 30px -18px rgba(0,0,0,.7)}
+
+  /* full-screen menu */
+  html.mnav-open header{position:fixed !important;z-index:9600 !important;background:transparent;box-shadow:none}
+  html.mnav-open, html.mnav-open body{overflow:hidden}
+  html.mnav-open header nav{display:flex !important;position:fixed;inset:0;z-index:1;flex-direction:column;flex-wrap:nowrap !important;align-items:flex-start;justify-content:center;gap:2px !important;padding:100px 28px 150px;background:#0B0C0E;overflow-y:auto}
+  html.mnav-open header .navlink{font-family:'Archivo',sans-serif;font-size:30px;font-weight:800;letter-spacing:.02em;padding:10px 0;opacity:.9}
+  html.mnav-open header .navlink.on{color:#FF6B52;border-bottom-color:transparent}
+  html.mnav-open header > .wrap > a.btn{display:inline-flex !important;position:fixed;left:28px;right:28px;bottom:36px;z-index:2;justify-content:center;min-height:54px !important}
+}
+
+@media (max-width:760px){
+  /* sustainability: small pill bottom-left instead of a vertical tab over the text.
+     "html body" + !important so these win over the page styles injected after this file. */
+  html body .sfloat{top:auto !important;bottom:20px !important;left:14px !important;transform:none !important}
+  html body .sf-tab{writing-mode:horizontal-tb !important;transform:none !important;min-height:48px;padding:0 16px !important;border-radius:999px !important;font-size:10px !important;letter-spacing:.14em !important}
+  html body .sf-tab svg{transform:none !important}
+  html body .sf-card{left:0 !important;top:auto !important;bottom:60px !important;box-sizing:border-box;width:calc(100vw - 28px) !important;max-width:380px;padding:20px 18px 18px !important;transform:translateY(14px) !important}
+  html body .sf-card::before{display:none}
+  html body .sfloat.open{z-index:9100 !important}
+  html body .sfloat.open .sf-card{transform:none !important}
+  html body .sf-logos{gap:5px}
+  html body .sf-logos span{height:40px;padding:4px}
+  html.mnav-open .sfloat, html.mnav-open .dock{display:none !important}
+}
