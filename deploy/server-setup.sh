@@ -24,10 +24,10 @@ sudo nginx -t && sudo systemctl enable --now nginx && sudo systemctl reload ngin
 echo "Site is live over HTTP on this server."
 
 # HTTPS only works once the Route 53 A records point at this server.
+# The nginx config above is replaced on every deploy, so certbot re-applies the
+# existing certificate each time (it only requests a new one when near expiry).
 if [ "$(dig +short $DOMAIN | tail -1)" = "$(curl -s https://checkip.amazonaws.com)" ]; then
-  if [ ! -d /etc/letsencrypt/live/$DOMAIN ]; then
-    sudo certbot --nginx -d $DOMAIN -d www.$DOMAIN --non-interactive --agree-tos --register-unsafely-without-email --redirect
-  fi
+  sudo certbot --nginx -d $DOMAIN -d www.$DOMAIN --non-interactive --agree-tos     --register-unsafely-without-email --redirect --keep-until-expiring
   echo "HTTPS enabled."
 else
   echo "DNS does not point here yet; rerun this script after it does to enable HTTPS."
