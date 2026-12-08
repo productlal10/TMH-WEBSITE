@@ -1,33 +1,55 @@
-THE MANUFACTURING HOUSE (themanufacturinghouse.com) - website export
-=====================================================================
+THE MANUFACTURING HOUSE (themanufacturinghouse.com) - website, ready to host
+==========================================================================
 
 Pages
   index.html          Home
   about.html          About us
   manufacturing.html  Manufacturing
-  lookbook.html       Lookbook
+  lookbook.html       Lookbook (collections, department and edit filters)
   team.html           Team
   investors.html      Investors
 
 Folders
-  assets/images/  every photo, logo, certificate and lookbook image used on the site
+  assets/images/  every photo, logo, certificate, investor photo and lookbook image used on the site
   assets/videos/  every video clip used on the site (MP4)
-  js/dc-lite.js   the small script that runs the page interactions (filters, carousels,
-                  counters, the YouTube player, the brief form and so on)
-  source/         the original design files from the Claude Design canvas (.dc.html),
-                  for reference only - their image paths point to the canvas, not to assets/
+  js/dc-lite.js   the small script that runs the page interactions (filters, carousels, counters,
+                  the YouTube player, the investor spotlight, the brief form and so on)
+  source/         the original design files from the Claude Design canvas (.dc.html), for reference
+                  only - their image paths point to the canvas, not to assets/
+
+How to put the parts together
+  The site is split into 7 zip files (TMH-website-part01-of-07.zip ... part07). Download all 7,
+  unzip each into the same place, and they combine into one folder: TheManufacturingHouse-website.
 
 How to view
-  Unzip the folder and open index.html in a browser. All links between pages work.
-  Fonts (Archivo, Inter, JetBrains Mono) load from Google Fonts, and the office video on the
-  Team page plays from YouTube, so those two need an internet connection.
+  Open index.html in a browser. All links between pages work.
+  Fonts (Archivo, Inter, JetBrains Mono) load from Google Fonts, and the office video on the Team
+  page plays from YouTube, so those two need an internet connection.
 
 How to put it online
-  Upload the whole folder, keeping its structure, to any static host (the domain's hosting,
-  Netlify, Vercel, Cloudflare Pages, S3, etc.). index.html is the home page.
+  It is a plain static site: no build step, no server code, no database. Upload the whole folder,
+  keeping its structure, to any static host (the domain's hosting, Netlify, Vercel, Cloudflare Pages,
+  S3, etc.).
 
 Notes for the developer
   - The "Start a project" brief opens the visitor's email app with a pre-filled message to
-    contact@lal10.com. The tech-pack file itself is not uploaded anywhere: the visitor attaches
-    it to that email. Connect a form service or backend if you want uploads to come in directly.
+    contact@lal10.com. The tech-pack file is not uploaded anywhere; the visitor attaches it to that
+    email. Connect a form service or backend if you want uploads to come in directly.
   - Contact links use contact@lal10.com and WhatsApp +91 96674 05701.
+
+
+Image credits and licences
+  - assets/images/primark-storefront.jpg (Manufacturing page, "On your shelf") is from Wikimedia
+    Commons: "PRIMARK store Boston Massachusetts 09172015.jpg", licensed under the GNU Free
+    Documentation License. Keep a credit line for it (for example in the footer or an image
+    credits page), or replace it with your own storefront photo before launch.
+  - Lookbook "For Global Brands" edits use the brands' own product photography (Leota, Primark,
+    The Souled Store, Wildfang, Zohar Ariel), as noted on the page. Check you are cleared to show them.
+  - Investor photos come from the investors' public LinkedIn profiles. Confirm each person is happy
+    to be shown before launch.
+
+Hosting checklist for the developer
+  1. Upload the whole TheManufacturingHouse-website folder to the host; index.html is the home page.
+  2. Point themanufacturinghouse.com DNS at the host and switch on HTTPS.
+  3. Connect the "Start a project" brief to a form service if you want submissions stored, not just emailed.
+  4. Add analytics and a sitemap/robots.txt if needed.
