@@ -28,6 +28,9 @@ echo "Site is live over HTTP on this server."
 # existing certificate each time (it only requests a new one when near expiry).
 if [ "$(dig +short $DOMAIN | tail -1)" = "$(curl -s https://checkip.amazonaws.com)" ]; then
   sudo certbot --nginx -d $DOMAIN -d www.$DOMAIN --non-interactive --agree-tos     --register-unsafely-without-email --redirect --keep-until-expiring
+  # HTTP/2 lets the browser download the site's many images in parallel over one connection.
+  sudo sed -i -E 's/listen (\[::\]:)?443 ssl;/listen \1443 ssl http2;/' /etc/nginx/sites-available/tmh
+  sudo nginx -t && sudo systemctl reload nginx
   echo "HTTPS enabled."
 else
   echo "DNS does not point here yet; rerun this script after it does to enable HTTPS."
