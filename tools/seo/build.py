@@ -363,7 +363,7 @@ CORE = [('', '1.0', 'weekly', 'factory-onsite-2024-12.jpg', 'Garment manufacture
         ('manufacturing.html', '0.9', 'monthly', 'po_floor.jpg', 'Apparel manufacturing process'),
         ('lookbook.html', '0.9', 'weekly', 'lookbook-cas-09-0.jpg', 'Private label clothing lookbook'),
         ('about.html', '0.8', 'monthly', 'factory-onsite-2024-13.jpg', 'About Lal10'),
-        ('team.html', '0.6', 'monthly', 'cu4.jpg', 'Team'),
+        ('team.html', '0.6', 'monthly', 'team-group.jpg', 'Team'),
         ('investors.html', '0.6', 'monthly', 'p_tour.jpg', 'Investors')]
 
 

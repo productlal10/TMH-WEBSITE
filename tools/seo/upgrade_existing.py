@@ -18,7 +18,7 @@ PAGES = {
     'about.html': ('About', 'About us · Garment sourcing company in India since 2017', 'factory-onsite-2024-13.jpg'),
     'manufacturing.html': ('Manufacturing', 'Apparel manufacturing in India · Design to delivery', None),
     'lookbook.html': ('Lookbook', 'The Lookbook · Private label clothing collection', None),
-    'team.html': ('Team', 'Team · Lal10 founders &amp; merchandisers, Noida', 'cu4.jpg'),
+    'team.html': ('Team', 'Team · Lal10 founders &amp; merchandisers, Noida', 'team-group.jpg'),
     'investors.html': ('Investors', 'Investors · Lal10 has raised $8.5M', 'p_tour.jpg'),
 }
 OLD_EYEBROW = {
